@@ -1,0 +1,128 @@
+<script>
+console.log("Task-1");
+
+let arr=[10,20,30]
+for(let i=0;i<arr.length;i++){
+    console.log(arr[i]);
+}
+
+console.log("Task-2");
+let num=[5, 10, 15]
+let sum=0
+for(let i=0;i<arr.length;i++){
+sum+=num[i]
+}
+console.log(sum);
+
+console.log("Task-3");
+let no=[1, 2, 3, 4, 5, 6]
+for(let i=0;i<no.length;i++){
+if(no[i]%2==0){
+     console.log(no[i]);
+}   
+}
+
+console.log("Task-4");
+
+let ten=[5, 12, 8, 20, 10]
+let count=0;
+for(let i=0;i<ten.length;i++){
+ if(ten[i]>10)
+{
+    count++
+}
+}
+console.log(count)
+
+console.log("Task-5")
+let second=[2, 4, 6]
+for(let i=0;i<arr.length;i++){
+second[i]=second[i]*2
+
+}console.log(second);
+
+console.log("Task-6");
+let arr4=[5, -2, 0, 8, -4, 0]
+let positive=0
+let negative=0
+let zero=0
+for(let i=0;i<arr4.length;i++){
+    if(arr4[i]>0){
+        positive++
+    }
+    else if(arr4[i]<0){
+        negative++
+    }
+    else{
+        zero++
+    }
+}
+
+console.log("positive:"+positive);
+console.log("negative:"+negative);
+console.log("zero:"+zero);
+
+
+console.log("Task-7");
+let odd=[10, 15, 20, 25, 30, 35]
+let copy=[]
+let a=0
+for(let i=0;i<odd.length;i++){
+if(odd[i]%2==1){
+    copy[a++]=odd[i]
+}
+}
+console.log(copy);
+
+console.log("Task-8")
+let index=-1
+const arr5=[10,20,30,20,50]
+let target =20
+for(let i=0;i<arr5.length;i++)
+{
+    if(arr5[i]===target)
+{
+    index=i
+}
+}
+console.log(index)
+
+console.log("Task 9")
+
+const oldArray=[10,20,30,40]
+const newArray=[]
+let p=0 
+for(let i=oldArray.length-1;i>=0;i--){
+    newArray[p++]=oldArray[i]
+
+}
+console.log(newArray)
+
+console.log("Task-10");
+const arr7=[8,3,1,1,2,5]
+for(let i=0;i<arr7.length;i++){
+    for(let j=i+1;j<arr7.length;j++){
+        if(arr7[i]===arr7[j])
+        {
+            for(let k=j;k<arr7.length-1;k++){
+                arr7[k]=arr7[k+1]
+            }
+             arr7.length--
+        j--
+        }
+       
+    }
+}
+for(let i=0;i<arr7.length;i++){
+    for(let j=i+1;j<arr7.length;j++){
+        if(arr7[i]<arr7[j]){
+            let temp=arr7[i]
+            arr7[i]=arr7[j]
+            arr7[j]=temp
+        }
+    }
+}
+console.log(arr7[arr7.length-2])
+
+</script>
+
