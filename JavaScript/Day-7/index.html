@@ -1,0 +1,70 @@
+<script>
+
+console.log("Task-1")
+const course=[
+    {name:"Js",price:50000},
+    {name:"React",price:10000},
+    {name:"Node",price:70000},
+    {name:"java",price:60000},
+    {name:"CSS",price:4000},
+    {name:"Html",price:3000}
+]
+
+const courseSorted=course.find((value)=>{
+    return (value.price >= 10000 && value.price <=70000)
+})
+
+console.log(courseSorted)
+
+const courseFilter = course.filter((value)=>{
+    return (value.price >= 10000 && value.price <=70000)
+})
+
+console.log(courseFilter)
+
+
+
+
+
+console.log("Task-2")
+
+const cart = [
+    { name: "Keyboard", price: 800, quantity: 2 },
+    { name: "Mouse", price: 500, quantity: 0 },
+    { name: "Headset", price: 1200, quantity: 1 }
+];
+
+const filteredCart = cart.filter((values) => {
+    return values.quantity > 0;
+});
+
+const newCart = filteredCart.map((values) => {
+    return {
+        name: values.name,
+        subtotal: values.price * values.quantity
+    };
+});
+const finalBill = newCart.reduce((total, values) => {
+    return total + values.subtotal;
+}, 0);
+
+console.log(newCart);
+console.log("Final Bill:", finalBill);
+
+
+
+
+
+console.log("Task-3")
+const marks = [45, 60, 75];
+
+const updatedMark = marks.map((mark) => {
+   return mark + 5;
+});
+
+console.log(updatedMark);
+updatedMark.forEach(
+    (values)=>{
+    console.log(values)
+})
+</script>
