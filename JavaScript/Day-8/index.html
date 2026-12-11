@@ -4,24 +4,19 @@
 console.log("Task-2");
 
     const outer=()=>{
-
         let count=0
         const inner=()=>{
 count++
-console.log(count);
-
+console.log(count)
         }
         return inner
     }
-
     let increment=outer()
     increment()
     increment()
     increment()
     increment()
     increment()
-
-
 
     console.log("Task-3");
 const checkNumber=(num)=> {
