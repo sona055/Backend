@@ -8,11 +8,13 @@ const App = () => {
   return (
 <>
 <div style={{textAlign:"center",background:"pink",padding:"175px"}}>
-<Navbar/>
+  <div style={{color:"White"}}>
+<Navbar /></div>
 <Welcome/>
 <img src={fav} alt="" />
 <Students/>
 <Footer/>
+
 
 </div>
 </>
